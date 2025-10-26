@@ -18,9 +18,6 @@
     </div>
   </div>
 
-  <div>
-    <img src="./mmy.png" alt="Clean Code" width="400" />
-  </div>
 
 </div>
 
