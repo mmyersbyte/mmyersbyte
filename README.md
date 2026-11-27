@@ -1,24 +1,46 @@
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 30px;">
+<div align="center">
 
-  <div>
-    <p align="center" style="margin: 0;">
-      <img src="https://img.shields.io/badge/Pedro%20Victor-800020?style=for-the-badge&logo=person&logoColor=white" alt="Pedro Victor Castro" />
-      <img src="https://img.shields.io/badge/-000?style=for-the-badge&logo=linux&logoColor=white" alt="Pinguim Linux" />
-    </p>
+<img src="./mmy.png" alt="Michael Myers reading Clean Code by the sea" width="720" />
 
-   <div align="center" style="margin-top: 10px;">
-      <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TYPESCRIPT" />
-      <img src="https://img.shields.io/badge/NODE-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="NODE" />
-      <br>
-      <img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MONGODB" />
-      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <br>
-      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-    </div>
-  </div>
+# Pedro Victor Castro
 
+**Backend-first developer** · Fortaleza, Brasil · building at MindChat AI
+
+*the 500 error is real… and he's coming for you.*
 
 </div>
 
-<p align="center">Backend-first developer.</p>
+---
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,nestjs,postgres,mongodb,docker,vitest&theme=dark" alt="TypeScript, Node.js, Express, NestJS, PostgreSQL, MongoDB, Docker, Vitest" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,threejs,py,c,git,linux&theme=dark" alt="React, Three.js, Python, C, Git, Linux" />
+</p>
+
+### Projects
+
+| | |
+|---|---|
+| **[eco](https://github.com/mmyersbyte/eco)** · [ecohistorias.com.br](https://ecohistorias.com.br) | Social (or antisocial) network for telling stories anonymously. Node, Express, Knex, PostgreSQL, JWT in httpOnly cookies, Docker. |
+| **[ecostories](https://github.com/mmyersbyte/ecostories)** | The React frontend for eco, with client-side caching and an interactive tutorial. |
+| **[portfolio3d](https://github.com/mmyersbyte/portfolio3d)** · [live](https://portfolio3d-seven-pi.vercel.app) | An isometric 3D room in Three.js, with a cat, a wardrobe, a chat and live weather. |
+| **[WittyWidgetServer](https://github.com/mmyersbyte/WittyWidgetServer)** | TypeScript backend for WittyWidget. |
+| **[vis_unichristus](https://github.com/mmyersbyte/vis_unichristus)** | Data visualization project in Python (Universidade Christus). |
+
+### What I care about
+
+- APIs that fail loudly and predictably, with validation at the edge (Zod) and clear errors
+- SOLID and clean architecture, without turning a CRUD into a cathedral
+- Tests that catch real bugs (Vitest)
+- Linux, always
+
+<div align="center">
+
+<sub>🔪 Halloween is every day in production.</sub>
+
+</div>
