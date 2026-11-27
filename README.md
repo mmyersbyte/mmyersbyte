@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="./mmy.png" alt="Michael Myers reading Clean Code by the sea" width="720" />
 
-# Pedro Victor Castro
+# Pedro Victor Castro de Sousa
 
 **Backend-first developer** · Fortaleza, Brasil 
 
@@ -21,8 +20,3 @@
 </p>
 
 
-<div align="center">
-
-<sub>🔪 Halloween is every day in production.</sub>
-
-</div>
